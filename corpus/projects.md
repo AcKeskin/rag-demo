@@ -15,6 +15,10 @@ An Obsidian plugin for slide decks where every slide is an infinite Excalidraw c
 
 Ali Can's setup for working with AI in Claude Code: coding rules that load before related code, a review pass after, safety hooks and memory. Built with Node.js. Source: github.com/AcKeskin/contexture.
 
+## Black Den
+
+A self-hosted chat and voice app Ali Can built for game nights with friends. Text, voice, screen share and a music bot, with desktop, web and Android clients. Built with Qt 6/QML, Go, LiveKit and AWS. The repo is private.
+
 ## Last Fighter
 
 A space shooter in Unity (C#) where you defend your station against waves of enemies that keep getting harder. Source: github.com/AcKeskin/LastFighter.
