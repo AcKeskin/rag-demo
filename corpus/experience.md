@@ -10,7 +10,7 @@ XR streaming software company in Munich, about 70 staff. Team of about 10 engine
 - Lead developer of the Stream clients on 9 device families: HoloLens 2, Meta Quest, Magic Leap 2, PICO, HTC Vive Focus 3, Snap Spectacles, Windows, Android and Web.
 - Turning the per-device clients into one device-agnostic OpenXR API layer (session, hands, controllers, frame override), so a new headset needs far less work.
 - Designing the company's OpenXR extensions for remote rendering, as a member of the Khronos OpenXR working group.
-- Added reprojection and motion estimation to the Monado-based OpenXR runtime, and tested it against the OpenXR conformance suite (CTS).
+- Worked on the Monado-based OpenXR runtime: helped with and reviewed reprojection and motion estimation, and tested it with the OpenXR conformance suite (CTS).
 - Lead developer on the Hub Client, the app customers use on the headset to sign in, browse and launch streamed apps.
 - Designed the shared WebRTC connection layer and native C++/JNI code for Android headsets, tuned for low latency.
 - Built the browser client from scratch in JavaScript with WebSockets and WebXR.
