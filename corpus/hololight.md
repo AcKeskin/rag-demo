@@ -30,7 +30,7 @@ He is replacing the per-device Stream clients with one device-agnostic OpenXR AP
 
 ## OpenXR runtime and extensions
 
-He added reprojection and motion estimation to the company's Monado-based OpenXR runtime and tested it with the OpenXR conformance test suite (CTS). He is designing Hololight's OpenXR extensions for remote rendering and is a member of the Khronos OpenXR working group.
+He worked on the company's Monado-based OpenXR runtime: he helped with and reviewed its reprojection and motion estimation, and tested it with the OpenXR conformance test suite (CTS). He is designing Hololight's OpenXR extensions for remote rendering and is a member of the Khronos OpenXR working group.
 
 ## Hub client
 
